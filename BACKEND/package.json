@@ -4,8 +4,8 @@
   "description": "",
   "main": "server.js",
   "scripts": {
-    "start": "node app",
-    "dev": "nodemon app"
+    "start": "node init && node app",
+    "dev": "node init && nodemon app"
   },
   "type": "module",
   "keywords": [],
